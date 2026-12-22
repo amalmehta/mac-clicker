@@ -5,3 +5,8 @@
 dist/
 
 .DS_Store
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
+/personalized_mac_clicker.md
